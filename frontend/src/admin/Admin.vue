@@ -2,7 +2,7 @@
     <div class="admin-container">
         <div class="admin-form-container">
             <form id="adminForm" @submit="handleSubmit" novalidate autocomplete="off">
-                <h3>ADMIN</h3>
+                <p class="eyebrow">Quang's Tacos · Kitchen</p><h3>Admin access</h3><p class="lede">Enter the admin password to open the order dashboard.</p>
 
                 <div v-if="errors.length" class="error-box">
                     <ul>
@@ -70,10 +70,11 @@ export default {
     padding: 2rem 9%;
 }
 
-.admin-container .admin-form-container {
-    background-color: #fff;
-    height: 100vh;
-}
+.admin-container .admin-form-container { background: transparent; height: 100vh; }
+.eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: 12px; font-weight: 700; color: #e4572e; margin: 0 0 .5rem; }
+.lede { color: #7a5c4d; margin: 0 0 1.2rem; }
+.admin-container .admin-form-container form .btn { background: #e4572e; color: #fff; border: 0; border-radius: 999px; padding: 1rem; font-weight: 700; text-transform: capitalize; cursor: pointer; }
+.admin-container .admin-form-container form .btn:hover { background: #2b1a12; }
 
 .admin-container .admin-form-container form {
     position: absolute;
@@ -85,7 +86,7 @@ export default {
     box-shadow: 0 1rem 1rem rgba(0, 0, 0, 0.05);
     border: 0.1rem solid rgba(0, 0, 0, 0.2);
     padding: 2rem;
-    border-radius: .5rem;
+    border-radius: 1.4rem;
     animation: fadeUp .4s linear;
 }
 
